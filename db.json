@@ -1,0 +1,88 @@
+{
+  "students": {
+    "_id": "ObjectId",
+    "studentId": "String",
+    "name": "String",
+    "password": "String",
+    "createdAt": "Date"
+  },
+
+  "staffs": {
+    "_id": "ObjectId",
+    "staffId": "String",
+    "name": "String",
+    "password": "String",
+    "createdAt": "Date"
+  },
+
+  "menu_items": {
+    "_id": "ObjectId",
+    "name": "String",
+    "description": "String",
+    "price": "Number",
+    "category": "String",
+    "imageUrl": "String",
+    "available": "Boolean",
+    "createdAt": "Date"
+  },
+
+  "orders": {
+    "_id": "ObjectId",
+    "orderNumber": "String",
+    "studentId": "ObjectId (ref->students)",
+    "items": [
+      {
+        "menuItemId": "ObjectId (ref->menu_items)",
+        "quantity": "Number",
+        "unitPrice": "Number"
+      }
+    ],
+    "status": "String (Placed|Preparing|Ready|Picked|Cancelled)",
+    "tokenNumber": "Number",
+    "pickupTimeEstimate": "Date",
+    "placedAt": "Date",
+    "paidAt": "Date",
+    "cancelledAt": "Date",
+    "totalPrice": "Number",
+    "paymentStatus": "String (Unpaid|Paid|Refunded)",
+    "feedbackGiven": "Boolean"
+  },
+
+  "payments": {
+    "_id": "ObjectId",
+    "orderId": "ObjectId (ref->orders)",
+    "studentId": "ObjectId (ref->students)",
+    "amount": "Number",
+    "method": "String (Card|bKash|Nagad|Cash)",
+    "status": "String (Success|Failed|Pending)",
+    "transactionId": "String",
+    "timestamp": "Date"
+  },
+
+  "feedbacks": {
+    "_id": "ObjectId",
+    "orderId": "ObjectId (ref->orders)",
+    "studentId": "ObjectId (ref->students)",
+    "rating": "Number (1-5)",
+    "comment": "String",
+    "timestamp": "Date",
+    "menuItemId": "ObjectId (ref->menu_items)"
+  },
+
+  "promotions": {
+    "_id": "ObjectId",
+    "title": "String",
+    "description": "String",
+    "discountPercent": "Number",
+    "validFrom": "Date",
+    "validTo": "Date",
+    "active": "Boolean"
+  },
+
+  "analytics_cache": {
+    "_id": "ObjectId",
+    "type": "String (sales|peak_hours|popular_items)",
+    "data": "Object",
+    "computedAt": "Date"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Chicken Biriyani",
+    "description": "Fragrant basmati rice with chicken, biriyani masala, boiled egg & salad.",
+    "price": 140,
+    "category": "Lunch",
+    "imageUrl": "https://images.unsplash.com/photo-1604909052743-94e73e5a4aa8",
+    "available": true
+  },
+  {
+    "name": "Khichuri & Chicken",
+    "description": "Soft moong dal khichuri served with spicy chicken curry.",
+    "price": 120,
+    "category": "Lunch",
+    "imageUrl": "https://images.unsplash.com/photo-1630385580004-7a512a95df19",
+    "available": true
+  },
+  {
+    "name": "Paratha with Dim Bhaji",
+    "description": "Crispy paratha served with egg bhaji & salad.",
+    "price": 40,
+    "category": "Breakfast",
+    "imageUrl": "https://images.unsplash.com/photo-1589307004391-bd6a513f3ade",
+    "available": true
+  },
+  {
+    "name": "Chicken Curry with Rice",
+    "description": "Steamed rice served with traditional chicken curry.",
+    "price": 100,
+    "category": "Lunch",
+    "imageUrl": "https://images.unsplash.com/photo-1637044566144-d1edb36bbfb3",
+    "available": true
+  },
+  {
+    "name": "Tehari",
+    "description": "Beef Tehari made with mustard oil & aromatic spices.",
+    "price": 150,
+    "category": "Lunch",
+    "imageUrl": "https://images.unsplash.com/photo-1668236543951-2b210b18a08d",
+    "available": true
+  },
+  {
+    "name": "Singara",
+    "description": "Crispy snack stuffed with potato & spices.",
+    "price": 10,
+    "category": "Snacks",
+    "imageUrl": "https://images.unsplash.com/photo-1571081875608-b3621e9c5f2a",
+    "available": true
+  },
+  {
+    "name": "Shingara & Chotpoti Combo",
+    "description": "Classic BD snack combo with sour & spicy chotpoti.",
+    "price": 60,
+    "category": "Snacks",
+    "imageUrl": "https://images.unsplash.com/photo-1656417707339-40f15059de8e",
+    "available": true
+  },
+  {
+    "name": "Burger",
+    "description": "Chicken patty burger with lettuce, mayo & cheese.",
+    "price": 150,
+    "category": "Fast Food",
+    "imageUrl": "https://images.unsplash.com/photo-1550317138-10000687a72b",
+    "available": true
+  },
+  {
+    "name": "Chicken Roll",
+    "description": "Spicy chicken filling wrapped in paratha.",
+    "price": 70,
+    "category": "Snacks",
+    "imageUrl": "https://images.unsplash.com/photo-1612340249954-7b43aa77629e",
+    "available": true
+  },
+  {
+    "name": "Cold Coffee",
+    "description": "Iced milk coffee topped with chocolate syrup.",
+    "price": 120,
+    "category": "Beverages",
+    "imageUrl": "https://images.unsplash.com/photo-1610911747096-b50e0c2b3191",
+    "available": true
+  }
+]

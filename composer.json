@@ -1,0 +1,19 @@
+{
+    "name": "smart-canteen/ordering-system",
+    "description": "A comprehensive web-based ordering system for canteens",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Smart Canteen Team",
+            "email": "info@smartcanteen.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "mongodb/mongodb": "^1.14"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    }
+}
